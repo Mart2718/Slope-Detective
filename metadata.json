@@ -1,0 +1,6 @@
+{
+  "name": "Slope Detective",
+  "description": "Master slope calculations across coordinates, tables, graphs, horizontal & vertical lines, and order independence with instant step-by-step feedback and streak tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
